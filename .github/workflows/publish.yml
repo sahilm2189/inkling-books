@@ -1,0 +1,37 @@
+# For a GitHub repository that holds only books. Copy it there as .github/workflows/publish.yml,
+# with publish.py in the top folder and the .storypack files in books/.
+# Every change to a book checks all books and rebuilds the shelf/ folder that the app reads.
+# If a file has a problem, the run fails with the reason and the shelf stays as it was.
+name: Update the book shelf
+
+on:
+  push:
+    branches: [main]
+    paths: ["books/**", "publish.py", ".github/workflows/publish.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: shelf
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+      - run: python3 publish.py books shelf
+      - name: Save the shelf
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A shelf
+          git diff --cached --quiet && { echo "Nothing changed."; exit 0; }
+          git commit -m "Update the book shelf"
+          # Another book may have been added while this ran; its own run follows.
+          git pull --rebase origin main
+          git push origin HEAD:main
