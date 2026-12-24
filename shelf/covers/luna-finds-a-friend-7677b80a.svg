@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" viewBox="0 0 1000 760" width="1000" height="760">
+  <g inkscape:groupmode="layer" id="fills" inkscape:label="fills" fill="#ffffff" stroke="#000000" stroke-width="5">
+    <rect x="0" y="0" width="1000" height="760" id="sea"/>
+    <ellipse cx="420" cy="360" rx="160" ry="90" id="luna-body"/>
+    <polygon points="260,360 170,290 170,430" id="luna-tail"/>
+    <circle cx="510" cy="340" r="12" fill="none"/>
+    <path d="M 760 680 q 60 -120 120 0 z" id="shell"/>
+  </g>
+</svg>

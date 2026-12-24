@@ -1,0 +1,25 @@
+{
+ "format": 1,
+ "books": [
+  {
+   "id": "luna-finds-a-friend",
+   "title": "Luna Finds a Friend",
+   "authors": [
+    "Sahil Mehta"
+   ],
+   "ages": [
+    4,
+    8
+   ],
+   "cover": "covers/luna-finds-a-friend-7677b80a.svg",
+   "packs": [
+    {
+     "id": "luna-finds-a-friend",
+     "file": "files/luna-finds-a-friend-effbc59b.storypack",
+     "bytes": 1979,
+     "sha256": "effbc59bca597a6537dfe743824e4f462b5db53d8de2257097ee4deabc840d77"
+    }
+   ]
+  }
+ ]
+}
