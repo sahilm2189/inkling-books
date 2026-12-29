@@ -3,6 +3,9 @@
 
     python3 publish.py books/ site/
 
+A book's category is the folder it is in, such as books/classic-books/. A book that is not in a category
+folder uses "category" in its pack.json.
+
 Writes site/books.json, site/files/ and site/covers/. Put the site folder on any web host.
 Needs only Python 3.9 or newer. If any file has a problem, nothing is written.
 """
@@ -18,10 +21,16 @@ from pathlib import Path
 ID = re.compile(r"[a-z0-9-]+")
 PAGE = re.compile(r"pages/\d+\.svg")
 MAX_BYTES = 50_000_000
+# The home page shelves. The app has the same list in BookCategory.kt: change both together.
+CATEGORIES = ["classic-books", "world-around-you", "inkling-special", "general-knowledge", "stories-from-past"]
 
 
-def read_pack(path):
+def read_pack(path, src):
     """The facts the shelf needs from one .storypack. Raises ValueError in plain words."""
+    place = path.relative_to(src)
+    folder = place.parts[0] if len(place.parts) > 1 else None
+    if folder and folder not in CATEGORIES:
+        raise ValueError(f'is in the folder "{folder}", which is not a category. The categories are: {", ".join(CATEGORIES)}')
     data = path.read_bytes()
     if len(data) > MAX_BYTES:
         raise ValueError("is bigger than 50 MB")
@@ -46,7 +55,10 @@ def read_pack(path):
     for key in ("id", "story"):
         if m.get(key) and not ID.fullmatch(m[key]):
             raise ValueError(f'pack.json "{key}" may only have lowercase letters, numbers and dashes, not "{m[key]}"')
-    return {"manifest": m, "data": data, "cover": cover_bytes, "sha": hashlib.sha256(data).hexdigest(), "from": path.name}
+    category = folder or m.get("category")
+    if category and category not in CATEGORIES:
+        raise ValueError(f'pack.json "category" is "{category}", but the categories are: {", ".join(CATEGORIES)}')
+    return {"manifest": m, "category": category, "data": data, "cover": cover_bytes, "sha": hashlib.sha256(data).hexdigest(), "from": place.as_posix()}
 
 
 def read_prices(path, book_ids):
@@ -68,13 +80,13 @@ def publish(src, out):
     problems, packs = [], {}
     for path in sorted(p for p in src.rglob("*") if p.is_file() and p.suffix.lower() == ".storypack"):
         try:
-            pack = read_pack(path)
+            pack = read_pack(path, src)
             pid = pack["manifest"]["id"]
             if pid in packs:
                 raise ValueError(f'has the same id "{pid}" as {packs[pid]["from"]}. Delete the old file or change the id')
             packs[pid] = pack
         except ValueError as e:
-            problems.append(f"{path.name} {e}")
+            problems.append(f"{path.relative_to(src).as_posix()} {e}")
 
     # A story and its activities are one book. An activity with no story here is a book of its own.
     def is_story(p):
@@ -115,11 +127,11 @@ def publish(src, out):
             (out / file).write_bytes(p["data"])
             listed.append({"id": p["manifest"]["id"], "file": file, "bytes": len(p["data"]), "sha256": p["sha"]})
         books.append({"id": book_id, "title": m["title"], "authors": m.get("authors", []), "ages": m.get("ages", [4, 8]),
-                      "cover": cover, **prices.get(book_id, {}), "packs": listed})
+                      "cover": cover, **({"category": members[0]["category"]} if members[0]["category"] else {}), **prices.get(book_id, {}), "packs": listed})
     books.sort(key=lambda b: b["title"].lower())
     (out / "books.json").write_text(json.dumps({"format": 1, "books": books}, indent=1, ensure_ascii=False), encoding="utf-8")
     for b in books:
-        print(f'{b["title"]}: {len(b["packs"])} file(s), rent {b.get("rentPrice", "no price")}, buy {b.get("buyPrice", "no price")}')
+        print(f'{b["title"]}: {b.get("category", "no category, so it shows under More books")}, {len(b["packs"])} file(s), rent {b.get("rentPrice", "no price")}, buy {b.get("buyPrice", "no price")}')
     print(f"{len(books)} book(s) on the shelf.")
     return []
 
