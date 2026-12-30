@@ -1,13 +1,13 @@
-# Inkling books
+# Books for the storybook app
 
-The books that parents can get over WiFi in the Inkling app (parent corner, **Get books**).
+The books that parents can get over WiFi in the storybook app (parent corner, **Get books**).
 
 ## Add a book
 
 1. Open the upload page of the book's category. The folder is the category tag, so there is nothing to write inside the book.
    - [Classic books](https://github.com/sahilm2189/inkling-books/upload/main/books/classic-books)
    - [World around you](https://github.com/sahilm2189/inkling-books/upload/main/books/world-around-you)
-   - [Inkling Special](https://github.com/sahilm2189/inkling-books/upload/main/books/inkling-special)
+   - [Special](https://github.com/sahilm2189/inkling-books/upload/main/books/special)
    - [General knowledge](https://github.com/sahilm2189/inkling-books/upload/main/books/general-knowledge)
    - [Stories from past](https://github.com/sahilm2189/inkling-books/upload/main/books/stories-from-past)
 2. Drag in the `.storypack` files: the story, and its activities and coloring pages if it has any.

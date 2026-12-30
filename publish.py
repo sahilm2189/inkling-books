@@ -22,7 +22,7 @@ ID = re.compile(r"[a-z0-9-]+")
 PAGE = re.compile(r"pages/\d+\.svg")
 MAX_BYTES = 50_000_000
 # The home page shelves. The app has the same list in BookCategory.kt: change both together.
-CATEGORIES = ["classic-books", "world-around-you", "inkling-special", "general-knowledge", "stories-from-past"]
+CATEGORIES = ["classic-books", "world-around-you", "special", "general-knowledge", "stories-from-past"]
 
 
 def read_pack(path, src):
