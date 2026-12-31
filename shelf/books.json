@@ -20,6 +20,44 @@
      "sha256": "effbc59bca597a6537dfe743824e4f462b5db53d8de2257097ee4deabc840d77"
     }
    ]
+  },
+  {
+   "id": "momo-is-too-big-to-hide",
+   "title": "Momo Is Too Big to Hide",
+   "authors": [
+    "Sahil Mehta"
+   ],
+   "ages": [
+    3,
+    6
+   ],
+   "cover": "covers/momo-is-too-big-to-hide-fbfd92a1.svg",
+   "packs": [
+    {
+     "id": "momo-is-too-big-to-hide",
+     "file": "files/momo-is-too-big-to-hide-c939e445.storypack",
+     "bytes": 30390,
+     "sha256": "c939e445ede4c033d87ef92394e9113d6ab7d565b09825927ee1cd0be206ea94"
+    },
+    {
+     "id": "momo-is-too-big-to-hide-coloring",
+     "file": "files/momo-is-too-big-to-hide-coloring-90185f0d.storypack",
+     "bytes": 7581,
+     "sha256": "90185f0d2f378201765e83774e9c0dac2769036c5dc114e54aeccc0edeb963ca"
+    },
+    {
+     "id": "momo-is-too-big-to-hide-find",
+     "file": "files/momo-is-too-big-to-hide-find-b66b7e39.storypack",
+     "bytes": 4200,
+     "sha256": "b66b7e399afa1efb753aaa3e33334395249c6e9f71297d91db64bd456a777433"
+    },
+    {
+     "id": "momo-is-too-big-to-hide-quiz",
+     "file": "files/momo-is-too-big-to-hide-quiz-615f7751.storypack",
+     "bytes": 5683,
+     "sha256": "615f7751b1f4119ede1bd188d2b3120c385e17ed1a07025ec345143ae3b0760f"
+    }
+   ]
   }
  ]
 }
