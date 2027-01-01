@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" viewBox="0 0 1000 760" width="1000" height="760">
+<g inkscape:groupmode="layer" id="fills" inkscape:label="fills" stroke="#000000" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+<path id="sky" fill="#BFEFFF" d="M0,0H1000V760H0Z"/>
+<path id="hills" fill="#35C04A" d="M0,620C200,510 380,530 520,610C680,520 860,530 1000,600V760H0Z"/>
+<g transform="translate(500,300) scale(1.2,1.2)" stroke-width="4.17">
+<path id="rain-cloud" fill="#B4C0D4" d="M-240,0C-330,0 -335,-120 -235,-125C-240,-215 -110,-245 -70,-175C-35,-275 130,-270 140,-165C235,-200 300,-120 250,-85C330,-70 315,0 245,0Z"/>
+<path fill="none" stroke="#000000" stroke-width="26" d="M-55,-95L-54.9,-95"/>
+<path fill="none" stroke="#ffffff" stroke-width="9" d="M-50,-101L-49.9,-101"/>
+<path fill="none" stroke="#FF7AB8" stroke-width="32" d="M-95,-65L-94.9,-65"/>
+<path fill="none" stroke="#000000" stroke-width="26" d="M55,-95L55.1,-95"/>
+<path fill="none" stroke="#ffffff" stroke-width="9" d="M60,-101L60.1,-101"/>
+<path fill="none" stroke="#FF7AB8" stroke-width="32" d="M95,-65L95.1,-65"/>
+<path fill="none" stroke="#000000" stroke-width="8.00" d="M-24,-69.0Q0,-41.0 24,-69.0"/>
+</g>
+<g transform="translate(200,400) scale(0.32,0.32)" stroke-width="15.62">
+<path id="raindrop" fill="#00B4FF" d="M0,-120C30,-70 72,-30 72,20C72,66 38,92 0,92C-38,92 -72,66 -72,20C-72,-30 -30,-70 0,-120Z"/>
+</g>
+<g transform="translate(300,540) scale(0.32,0.32)" stroke-width="15.62">
+<path id="raindrop-2" fill="#00B4FF" d="M0,-120C30,-70 72,-30 72,20C72,66 38,92 0,92C-38,92 -72,66 -72,20C-72,-30 -30,-70 0,-120Z"/>
+</g>
+<g transform="translate(700,420) scale(0.32,0.32)" stroke-width="15.62">
+<path id="raindrop-3" fill="#00B4FF" d="M0,-120C30,-70 72,-30 72,20C72,66 38,92 0,92C-38,92 -72,66 -72,20C-72,-30 -30,-70 0,-120Z"/>
+</g>
+<g transform="translate(800,560) scale(0.32,0.32)" stroke-width="15.62">
+<path id="raindrop-4" fill="#00B4FF" d="M0,-120C30,-70 72,-30 72,20C72,66 38,92 0,92C-38,92 -72,66 -72,20C-72,-30 -30,-70 0,-120Z"/>
+</g>
+<g transform="translate(880,400) scale(0.32,0.32)" stroke-width="15.62">
+<path id="raindrop-5" fill="#00B4FF" d="M0,-120C30,-70 72,-30 72,20C72,66 38,92 0,92C-38,92 -72,66 -72,20C-72,-30 -30,-70 0,-120Z"/>
+</g>
+<g transform="translate(130,570) scale(0.32,0.32)" stroke-width="15.62">
+<path id="raindrop-6" fill="#00B4FF" d="M0,-120C30,-70 72,-30 72,20C72,66 38,92 0,92C-38,92 -72,66 -72,20C-72,-30 -30,-70 0,-120Z"/>
+</g>
+<g transform="translate(500,530) scale(1.5,1.5)" stroke-width="3.33">
+<path fill="none" stroke="#000000" stroke-width="9.00" d="M-66,24Q-92,10.200000000000001 -108,-22"/>
+<path fill="none" stroke="#000000" stroke-width="9.00" d="M66,24Q92,10.200000000000001 108,-22"/>
+<path id="drip" fill="#0084FF" d="M0,-120C30,-70 72,-30 72,20C72,66 38,92 0,92C-38,92 -72,66 -72,20C-72,-30 -30,-70 0,-120Z"/>
+<path fill="none" stroke="#FF7AB8" stroke-width="20" d="M-46,38L-45.9,38"/>
+<path fill="none" stroke="#000000" stroke-width="22" d="M-26,10L-25.9,10"/>
+<path fill="none" stroke="#ffffff" stroke-width="7" d="M-22,6L-21.9,6"/>
+<path fill="none" stroke="#FF7AB8" stroke-width="20" d="M46,38L46.1,38"/>
+<path fill="none" stroke="#000000" stroke-width="22" d="M26,10L26.1,10"/>
+<path fill="none" stroke="#ffffff" stroke-width="7" d="M30,6L30.1,6"/>
+<path fill="none" stroke="#000000" stroke-width="6.00" d="M-17,39.0Q0,67.0 17,39.0"/>
+</g>
+</g>
+<g inkscape:groupmode="layer" id="hotspots" inkscape:label="hotspots" fill="none" stroke="none">
+
+</g>
+</svg>

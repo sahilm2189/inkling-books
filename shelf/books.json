@@ -59,6 +59,84 @@
      "sha256": "615f7751b1f4119ede1bd188d2b3120c385e17ed1a07025ec345143ae3b0760f"
     }
    ]
+  },
+  {
+   "id": "the-lion-and-the-mouse",
+   "title": "The Lion and the Mouse",
+   "authors": [
+    "Sahil Mehta"
+   ],
+   "ages": [
+    3,
+    6
+   ],
+   "cover": "covers/the-lion-and-the-mouse-5d267461.svg",
+   "category": "classic-books",
+   "packs": [
+    {
+     "id": "the-lion-and-the-mouse",
+     "file": "files/the-lion-and-the-mouse-37abf558.storypack",
+     "bytes": 31977,
+     "sha256": "37abf558ebae8bab6d3f94e05ce6ef47ffd8b5ec94f7960f6696742603b21642"
+    },
+    {
+     "id": "the-lion-and-the-mouse-coloring",
+     "file": "files/the-lion-and-the-mouse-coloring-73161e9f.storypack",
+     "bytes": 5840,
+     "sha256": "73161e9f0c1aa9d5042778096d8cf69a3d9b9623000650b88c2110e9d8f347c8"
+    },
+    {
+     "id": "the-lion-and-the-mouse-find",
+     "file": "files/the-lion-and-the-mouse-find-ca0cfa86.storypack",
+     "bytes": 3543,
+     "sha256": "ca0cfa8655fdfc6ec20c6734bcbc746993f7409f3e0e8c5364ef763edc6c2f76"
+    },
+    {
+     "id": "the-lion-and-the-mouse-quiz",
+     "file": "files/the-lion-and-the-mouse-quiz-5677ffeb.storypack",
+     "bytes": 5772,
+     "sha256": "5677ffeb6467d9e1a9b262f3cc54779b903c30b02c0d8025852b1f9dab1db7a2"
+    }
+   ]
+  },
+  {
+   "id": "where-does-the-rain-go",
+   "title": "Where Does the Rain Go?",
+   "authors": [
+    "Sahil Mehta"
+   ],
+   "ages": [
+    3,
+    6
+   ],
+   "cover": "covers/where-does-the-rain-go-74f0987d.svg",
+   "category": "world-around-you",
+   "packs": [
+    {
+     "id": "where-does-the-rain-go",
+     "file": "files/where-does-the-rain-go-73a69b81.storypack",
+     "bytes": 15443,
+     "sha256": "73a69b81e8e28bae7a0529e010ff4476bc1741a343304e4d4243245e52dacf79"
+    },
+    {
+     "id": "where-does-the-rain-go-coloring",
+     "file": "files/where-does-the-rain-go-coloring-0f0077a2.storypack",
+     "bytes": 3588,
+     "sha256": "0f0077a288cdb6af30072fe15fb27e1524d5df499c82a85c725a1163b154ad0f"
+    },
+    {
+     "id": "where-does-the-rain-go-find",
+     "file": "files/where-does-the-rain-go-find-f0dedc25.storypack",
+     "bytes": 5187,
+     "sha256": "f0dedc257f032d15c27807e62eff03bdb3f388e62bef5cc09a56d3a4a28dfe82"
+    },
+    {
+     "id": "where-does-the-rain-go-quiz",
+     "file": "files/where-does-the-rain-go-quiz-9f9bf072.storypack",
+     "bytes": 6176,
+     "sha256": "9f9bf072693f385f2fd02263634c281bb8682f09b62a0992e4f1613cb9ba4d09"
+    }
+   ]
   }
  ]
 }
