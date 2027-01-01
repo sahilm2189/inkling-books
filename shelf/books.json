@@ -100,6 +100,45 @@
    ]
   },
   {
+   "id": "the-clever-crow",
+   "title": "The Clever Crow",
+   "authors": [
+    "Sahil Mehta"
+   ],
+   "ages": [
+    3,
+    6
+   ],
+   "cover": "covers/the-clever-crow-8355865e.svg",
+   "category": "classic-books",
+   "packs": [
+    {
+     "id": "the-clever-crow",
+     "file": "files/the-clever-crow-0d641113.storypack",
+     "bytes": 25623,
+     "sha256": "0d641113f00afbe31b499ae56413ed54b219958ff14aadc6b80b6a5e9253e0ae"
+    },
+    {
+     "id": "the-clever-crow-coloring",
+     "file": "files/the-clever-crow-coloring-1e027a28.storypack",
+     "bytes": 6930,
+     "sha256": "1e027a286e14d75eee7e2e79917017245d5f4cbabf08e44c2a7c32d7ce8054a0"
+    },
+    {
+     "id": "the-clever-crow-find",
+     "file": "files/the-clever-crow-find-7aa2816c.storypack",
+     "bytes": 3860,
+     "sha256": "7aa2816ce42ca3f9468f8105d2e7475b08b52fd27e69db97fc2b388c8a2c7cac"
+    },
+    {
+     "id": "the-clever-crow-quiz",
+     "file": "files/the-clever-crow-quiz-70ad3d5f.storypack",
+     "bytes": 6029,
+     "sha256": "70ad3d5f3e23338e5a446283e09e148c6904db6f47499e752755e7475d8a9ff8"
+    }
+   ]
+  },
+  {
    "id": "the-lion-and-the-mouse",
    "title": "The Lion and the Mouse",
    "authors": [
