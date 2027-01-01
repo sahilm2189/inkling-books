@@ -61,6 +61,45 @@
    ]
   },
   {
+   "id": "one-mango-three-friends",
+   "title": "One Mango, Three Friends",
+   "authors": [
+    "Sahil Mehta"
+   ],
+   "ages": [
+    3,
+    6
+   ],
+   "cover": "covers/one-mango-three-friends-5387fdd7.svg",
+   "category": "special",
+   "packs": [
+    {
+     "id": "one-mango-three-friends",
+     "file": "files/one-mango-three-friends-1a1c921a.storypack",
+     "bytes": 29549,
+     "sha256": "1a1c921a91bf5dff8e8ccfa0d1516e61140ba7f54e8355863ddd0c46ed01c7ff"
+    },
+    {
+     "id": "one-mango-three-friends-coloring",
+     "file": "files/one-mango-three-friends-coloring-7761b545.storypack",
+     "bytes": 5528,
+     "sha256": "7761b545632dfe4e242acde99b9a4864b55c9f764a7f47965be81f107c3356cb"
+    },
+    {
+     "id": "one-mango-three-friends-find",
+     "file": "files/one-mango-three-friends-find-2652d769.storypack",
+     "bytes": 4317,
+     "sha256": "2652d7699094e9417694993cf9c1075f58996dd1dd4dfd4d9333c84b832cae65"
+    },
+    {
+     "id": "one-mango-three-friends-quiz",
+     "file": "files/one-mango-three-friends-quiz-50dc9231.storypack",
+     "bytes": 5531,
+     "sha256": "50dc92313d2efae8e999d748a4f7c2516e786159aa9eb3c9ae8998cd8d5a8600"
+    }
+   ]
+  },
+  {
    "id": "the-lion-and-the-mouse",
    "title": "The Lion and the Mouse",
    "authors": [
