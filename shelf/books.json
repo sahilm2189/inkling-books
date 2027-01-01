@@ -100,6 +100,45 @@
    ]
   },
   {
+   "id": "the-brothers-who-learned-to-fly",
+   "title": "The Brothers Who Learned to Fly",
+   "authors": [
+    "Sahil Mehta"
+   ],
+   "ages": [
+    3,
+    6
+   ],
+   "cover": "covers/the-brothers-who-learned-to-fly-f243d350.svg",
+   "category": "stories-from-past",
+   "packs": [
+    {
+     "id": "the-brothers-who-learned-to-fly",
+     "file": "files/the-brothers-who-learned-to-fly-df7d49a4.storypack",
+     "bytes": 33097,
+     "sha256": "df7d49a4618d7b2d9b475c3526ed91f8654bb85510b3370e662ceacd016ebe8f"
+    },
+    {
+     "id": "the-brothers-who-learned-to-fly-coloring",
+     "file": "files/the-brothers-who-learned-to-fly-coloring-10c25952.storypack",
+     "bytes": 6080,
+     "sha256": "10c25952c53fac70b5cf824fcafb6c1e70e2d0e2ad148a4c2f644451b09872f3"
+    },
+    {
+     "id": "the-brothers-who-learned-to-fly-find",
+     "file": "files/the-brothers-who-learned-to-fly-find-449293c2.storypack",
+     "bytes": 4224,
+     "sha256": "449293c24638e7d7b5b7bf0b6fd0c8b09639b798e47d78ac01af88fa5f2428a6"
+    },
+    {
+     "id": "the-brothers-who-learned-to-fly-quiz",
+     "file": "files/the-brothers-who-learned-to-fly-quiz-da773f40.storypack",
+     "bytes": 5715,
+     "sha256": "da773f40c5c5a4e985fab8fe48df74bd0b410b3acccfbdf89a359bc7f32464b6"
+    }
+   ]
+  },
+  {
    "id": "the-clever-crow",
    "title": "The Clever Crow",
    "authors": [
