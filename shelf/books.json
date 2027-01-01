@@ -176,6 +176,45 @@
      "sha256": "9f9bf072693f385f2fd02263634c281bb8682f09b62a0992e4f1613cb9ba4d09"
     }
    ]
+  },
+  {
+   "id": "who-sleeps-when",
+   "title": "Who Sleeps When?",
+   "authors": [
+    "Sahil Mehta"
+   ],
+   "ages": [
+    3,
+    6
+   ],
+   "cover": "covers/who-sleeps-when-15822fe6.svg",
+   "category": "general-knowledge",
+   "packs": [
+    {
+     "id": "who-sleeps-when",
+     "file": "files/who-sleeps-when-76b5064b.storypack",
+     "bytes": 19756,
+     "sha256": "76b5064b2644b379b875caa0e7f506c615331bddea889d8acef263bafdb82749"
+    },
+    {
+     "id": "who-sleeps-when-coloring",
+     "file": "files/who-sleeps-when-coloring-1819df50.storypack",
+     "bytes": 7894,
+     "sha256": "1819df5018584ed29fb2c530dcdc7a4650f8bac40dca5b31b4a38f4ea5252254"
+    },
+    {
+     "id": "who-sleeps-when-find",
+     "file": "files/who-sleeps-when-find-fe9e89e6.storypack",
+     "bytes": 3935,
+     "sha256": "fe9e89e682a6f3dcb941f3f63cbd49a4f5121e49e8f90a207878069f8b83e6be"
+    },
+    {
+     "id": "who-sleeps-when-quiz",
+     "file": "files/who-sleeps-when-quiz-dad41931.storypack",
+     "bytes": 5252,
+     "sha256": "dad41931e171707a6a25db2cb00edcff27922ff84f337b64dcad6270aae8ed03"
+    }
+   ]
   }
  ]
 }
